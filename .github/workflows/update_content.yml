@@ -4,8 +4,6 @@ on:
   pull_request:
     branches:
       - main # or any other branch you want to target
-
-workflow: # <--- Add a key here!
 jobs:
   update-content:
     runs-on: ubuntu-latest
